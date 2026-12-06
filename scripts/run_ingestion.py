@@ -1,4 +1,5 @@
 ﻿import json
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -10,6 +11,7 @@ from src.ingestion.loader import load_documents
 
 RAW = Path("data/raw")
 OUT = Path("data/processed/chunks.jsonl")
+TAGS = re.compile(r"</?(u|b|i|em|strong|span|mark)>", re.I)
 
 
 def main():
@@ -17,6 +19,8 @@ def main():
     if not docs:
         sys.exit("No usable documents found in data/raw")
     chunks = chunk_documents(docs, max_chars=1200, overlap=200)
+    for c in chunks:
+        c["text"] = TAGS.sub("", c["text"])
     OUT.parent.mkdir(parents=True, exist_ok=True)
     with OUT.open("w", encoding="utf-8") as f:
         for c in chunks:

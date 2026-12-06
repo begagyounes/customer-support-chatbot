@@ -10,3 +10,4 @@ data/processed/*
 chroma_db/
 .DS_Store
 data/saved_html/
+data/index/
