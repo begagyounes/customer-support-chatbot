@@ -44,10 +44,6 @@ Command-line alternative: `python scripts/ask.py "How heavy can my hand luggage 
 - Escalation: 8/8 questions that must be escalated are escalated.
 - Selected similarity threshold: 0.5.
 
-## Notebooks
-The experiments are plain scripts; the `notebooks/` folder is reserved for Jupyter notebooks (`.ipynb` only).
-To open or run notebooks, install: `pip install jupyter nbformat nbconvert ipykernel matplotlib pandas`.
-
 ## Limits
 Small self-written test set (50 questions), escalation rules tuned on the same set, partial answers in
 Arabic, knowledge base limited to 15 saved pages. See the final report for details.
@@ -58,3 +54,7 @@ Qwen3-4B-Instruct (generation) and BGE-M3 (embeddings), both run locally through
 
 ## Delivery note
 The flash-drive copy of this project contains only the files required by the submission layout (README.md, requirements.txt, src/, notebooks/, .git/). The full project (scripts/, docs/, evaluation/, tests/) is stored in the git history of this folder and on GitHub: run `git restore .` inside this folder or clone https://github.com/begagyounes/customer-support-chatbot to get it. The index (data/index) is rebuilt with scripts/build_index.py from the saved source pages (data/raw), which are not redistributed.
+
+## Notebooks
+Two Jupyter notebooks are in `notebooks/` (`.ipynb` only): `01_evaluation_analysis.ipynb` (recomputes the report numbers from the saved evaluation outputs, no model call) and `02_demo_pipeline.ipynb` (runs 5 questions through `answer()`; Ollama must be running).
+They need, in addition to `requirements.txt`: `pip install jupyter nbformat nbconvert ipykernel matplotlib pandas`. Start them from the repo root or from `notebooks/`.
