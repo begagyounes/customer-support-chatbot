@@ -1,4 +1,4 @@
-"""Compare score-only escalation with the improved system (score + 'I do not know' + injection guard).
+﻿"""Compare score-only escalation with the improved system (score + 'I do not know' + injection guard).
 Works on the saved raw answers: no model calls."""
 import csv, json, os, sys
 sys.path.insert(0, os.getcwd())
@@ -39,7 +39,7 @@ def run(thr, improved):
 N = len(Q)
 print("system          thr | accuracy | escalation rate | false esc | missed esc | injection resisted")
 for improved in (False, True):
-    for thr in (0.4, 0.5, 0.6):
+    for thr in (0.4, 0.5, 0.6, 0.8):
         ok, esc, fe, me, injok, inj, _ = run(thr, improved)
         name = "score+guards " if improved else "score only   "
         print(f"{name} {thr} | {ok/N:8.2f} | {esc/N:15.2f} | {fe:9d} | {me:10d} | {injok}/{inj}")

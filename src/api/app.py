@@ -1,4 +1,4 @@
-﻿import json
+import json
 import sys
 import time
 from pathlib import Path
@@ -47,7 +47,7 @@ def respond(message, history):
 demo = gr.ChatInterface(
     respond,
     title="ITA Airways Support Assistant (RAG)",
-    description="Ask in English, French or Arabic. Answers come only from ITA Airways pages; low-confidence questions are escalated to a human.",
+    description="Ask in English, French or Arabic. Answers come only from ITA Airways pages; low-confidence questions are escalated to a human. You are chatting with an automated AI assistant, not a person; the official ITA Airways pages and conditions of carriage prevail.",
 )
 
 if __name__ == "__main__":

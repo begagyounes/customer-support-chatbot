@@ -1,0 +1,56 @@
+=== Q01 [en] How heavy can my hand luggage be?
+EXPECTED: 8 kg|8kg   (source: baggage_hand_en.pdf|baggage_allowance_en.pdf)
+ANSWER:   Your hand luggage can be up to 8 kg [1].
+
+=== Q03 [en] How many checked bags can I bring in Economy?
+EXPECTED: 23   (source: baggage_info_en.pdf|baggage_allowance_en.pdf)
+ANSWER:   In Economy, you can bring 1 x 23 kg of checked baggage [1].
+
+=== Q08 [en] What happens if my flight is cancelled?
+EXPECTED: refund|rebook|re-rout|alternative   (source: cancelled_flights_en.pdf|passengers_rights_en.pdf)
+ANSWER:   If your flight is canceled, you are entitled to re-routing on another flight operated by the carrier or alternative comparable travel solutions to reach your final destination as soon as possible, or a full refund of the ticket price [1]. You may also be entitled to financial compensation, except in cases of extraordinary circumstances such as adverse weather, political instability, or strikes [1]. If you choose to make your own arrangements instead of accepting the offered assistance, the carrier will not reimburse your costs [3]. For refunds, the request must be submitted by the person or company that issued the ticket, or through the email or online form provided in the cancellation notification [2]. Compensation is not available if the cancellation is due to extraordinary circumstances or if the flight is canceled at least 14 days before departure, or within 7 days before departure under specific time constraints [5].
+
+=== Q10 [en] How much compensation is due for denied boarding on a flight over 3,500 km?
+EXPECTED: 600   (source: passengers_rights_en.pdf)
+ANSWER:   For denied boarding on a flight over 3,500 km, the compensation amounts to €600.00 [1]. This amount is reduced by 50% if the alternative flight arrival time does not exceed the scheduled arrival time by more than four hours [2]. However, the base compensation for flights over 3,500 km is €600.00.
+
+=== Q13 [en] Can I change the name on my ticket?
+EXPECTED: not allowed|not permitted|correction|cannot|not possible   (source: booking_management_faq_en.pdf|change_flight_en.pdf)
+ANSWER:   Name changes are not permitted under the fare rules [3]. However, limited corrections such as typographical errors, transposition, or changes due to marriage or divorce are allowed [1]. Therefore, limited name corrections are permitted, but not full name changes. [1]
+
+=== Q17 [en] When does online check-in open?
+EXPECTED: 48 hours   (source: checkin_en.pdf)
+ANSWER:   Online check-in opens 48 hours before your flight's departure [1].
+
+=== Q22 [en] How early do I have to request wheelchair assistance?
+EXPECTED: 48 hours   (source: accessible_travel_en.pdf|dedicated_assistance_faq_en.pdf)
+ANSWER:   You must request wheelchair assistance at the time of booking or by contacting ITA Airways within at least 48 hours before departure [1].
+
+=== Q27 [fr] Comment demander une assistance en fauteuil roulant ?
+EXPECTED: 48   (source: accessible_travel_en.pdf|dedicated_assistance_faq_en.pdf)
+ANSWER:   Vous pouvez demander une assistance en fauteuil roulant en faisant une demande lors de la réservation de votre vol ou en contactant l'équipe d'assistance de ITA Airways au moins 48 heures avant le départ [1]. Vous pouvez également appeler le numéro +39 06 85960020 [3].
+
+=== Q28 [fr] Quel est le poids maximum du bagage à main ?
+EXPECTED: 8   (source: baggage_hand_en.pdf|baggage_allowance_en.pdf)
+ANSWER:   Le poids maximum du bagage à main est de 8 kg [2].
+
+=== Q29 [fr] Que se passe-t-il si mon vol est annulé ?
+EXPECTED: rembours|réacheminement|reprogramm|alternatif|autre vol   (source: cancelled_flights_en.pdf|passengers_rights_en.pdf)
+ANSWER:   Si votre vol est annulé, ITA Airways vous offre le choix entre un remboursement ou une réorganisation sur un autre vol vers votre destination, soit rapidement, soit à une date ultérieure selon vos préférences, en fonction de la disponibilité des places [1]. Vous êtes également susceptible d'être éligible à une compensation financière, sauf dans certains cas spécifiés par les réglementations européennes [2]. Si vous choisissez de faire vos propres arrangements après avoir reçu une aide, ITA Airways ne vous rembourse pas les frais encourus [3]. Pour les réservations effectuées via un agent de voyage ou un tiers, le demandeur doit faire la demande par eux-mêmes, car ITA Airways ne peut rembourser que la personne ou l'entreprise ayant émis le billet [1].
+
+=== Q34 [ar] كم الوزن المسموح به للحقيبة المحمولة؟
+EXPECTED: 8   (source: baggage_hand_en.pdf|baggage_allowance_en.pdf)
+ANSWER:   الوزن المسموح به للحقيبة المحمولة هو 8 كجم [1].
+
+=== Q36 [ar] ماذا يحدث إذا تم إلغاء رحلتي؟
+EXPECTED: استرداد|إعادة|بديلة|تعويض|المبلغ   (source: cancelled_flights_en.pdf|passengers_rights_en.pdf)
+ANSWER:   إذا تم إلغاء رحلتك، فإن شركة ITA Airways ستجعلك تختار بين إلغاء التذكرة أو إعادة الحجز على رحلة بديلة إلى وجهتك في أسرع وقت ممكن أو في وقت لاحق حسب اختيارك، مع الأخذ بعين الاعتبار توفر المقاعد [1]. كما أنك قد تكون مؤهلًا للحصول على تعويض مالي، إلا في حالات محددة وفقًا للوائح الأوروبية [2]. وإذا رفضت المساعدة المقدمة وقررت أن تُنظم رحلتك بنفسك، فإن الشركة لن تُعيد تغطية التكاليف التي تُنفّذها [3].
+
+=== Q38 [ar] كيف أطلب مساعدة بكرسي متحرك؟
+EXPECTED: 48   (source: accessible_travel_en.pdf|dedicated_assistance_faq_en.pdf)
+ANSWER:   يمكنك طلب مساعدة بكرسي متحرك عند حجز رحلتك، أو بالاتصال بفريق الدعم في وقت مبكر، لا يتجاوز 48 ساعة قبل وقت المغادرة [1]. يمكنك أيضًا طلب توصيل كرسي متحرك (يدوي أو كهربائي) عند الحجز أو الاتصال بالفريق [4].
+
+=== Q40 [ar] هل يمكنني السفر مع كلب الإرشاد؟
+EXPECTED: نعم|مجان|يمكن   (source: dedicated_assistance_faq_en.pdf|accessible_travel_en.pdf)
+ANSWER:   نعم، يمكنك السفر مع كلب الإرشاد. [2]
+
